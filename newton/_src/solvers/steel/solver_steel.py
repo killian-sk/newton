@@ -2231,9 +2231,6 @@ class SolverSteel(SolverBase, CouplingInterface):
         :class:`SolverSteel`, its constructor options and its solver-specific
         attributes may change without the normal deprecation period.
 
-    Steel's manual is at https://steel.skild.ai/: concepts, guides, tutorials, the
-    constructor option reference and the changelog. It is not shipped in this package.
-
     Each step evaluates forward kinematics and inverse dynamics on the articulation
     tree, builds the joint-space mass matrix with the composite rigid body algorithm
     (CRBA) and factors it, and integrates an unconstrained velocity prediction
@@ -2587,6 +2584,10 @@ class SolverSteel(SolverBase, CouplingInterface):
 
         With ``enable_sleeping``, :attr:`SolverSteel.Observables.body_awake` reports per-body sleep
         flags; see :ref:`steel_sleep_observable`.
+
+    See Also:
+        Steel's manual, tutorials, option reference and changelog are at
+        https://steel.skild.ai/ and are not shipped in this package.
 
     Example:
 
